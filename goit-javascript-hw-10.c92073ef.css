@@ -1,0 +1,21 @@
+.box {
+  width: 50px;
+  height: 50px;
+  transition: all .4s ease-in;
+}
+
+.box-red {
+  background-color: red;
+  margin-bottom: 10px;
+}
+
+.box-blue {
+  background-color: #00f;
+  margin-bottom: 20px;
+}
+
+.box-green {
+  background-color: green;
+  margin-bottom: 30px;
+}
+/*# sourceMappingURL=goit-javascript-hw-10.c92073ef.css.map */
