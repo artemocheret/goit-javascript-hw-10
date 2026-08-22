@@ -1,0 +1,20 @@
+.box {
+  width: 50px;
+  height: 50px;
+  transition: all 0.4s ease-in;
+}
+
+.box-red {
+  background-color: red;
+  margin-bottom: 10px;
+}
+
+.box-blue {
+  background-color: blue;
+  margin-bottom: 20px;
+}
+
+.box-green {
+  background-color: green;
+  margin-bottom: 30px;
+}
